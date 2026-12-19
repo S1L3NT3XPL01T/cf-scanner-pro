@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
 CF Scanner Pro - Advanced Cloudflare Clean IP Scanner
-Author: Built for Amirhossein Bahrami
 """
 
 import argparse
@@ -133,4 +132,4 @@ if __name__ == "__main__":
     main()
 
 
-# made by Amirprx3
+# made by S1L3NT3XPL01T
